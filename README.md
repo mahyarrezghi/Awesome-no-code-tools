@@ -86,6 +86,7 @@ Originally published as
 
 ### Design, Websites
 * [Webflow](https://webflow.com) - All-in-one web design platform
+* [Cachecool](https://cache.cool) - Website builder for small businesses using finished HTML templates
 
 ### Ecommerce
 * [Shopify](https://fr.shopify.com/) - Build your ecommerce store
